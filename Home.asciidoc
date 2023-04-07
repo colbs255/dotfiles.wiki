@@ -1,0 +1,6 @@
+= Welcome to the dotfiles wiki!
+
+== TOOD
+
+- replace install script with makefile
+- GitHub action to push docker image
