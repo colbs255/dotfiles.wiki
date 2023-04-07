@@ -4,3 +4,10 @@
 
 - replace install script with makefile
 - GitHub action to push docker image
+
+== Neovim
+
+- Git: Float term, toggle term, lazygit, neogit
+- LSP
+- Debug
+- Copy semantics of LazyVim
