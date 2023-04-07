@@ -4,6 +4,7 @@
 
 - replace install script with makefile
 - GitHub action to push docker image
+- install everything in one command
 
 == Neovim
 
