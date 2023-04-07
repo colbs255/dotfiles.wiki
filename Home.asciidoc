@@ -5,7 +5,6 @@
 - replace install script with makefile
 - GitHub action to push docker image
 - install everything in one command
-- Fix branch permissions
 - Fix commit signing
 - Improve stow (dot files flag)
 
