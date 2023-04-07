@@ -13,4 +13,4 @@
 - Git: Float term, toggle term, lazygit, neogit
 - LSP
 - Debug
-- Copy semantics of LazyVim
+- Copy conventions of LazyVim
