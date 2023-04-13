@@ -2,9 +2,7 @@
 
 == TODO
 
-- replace install script with makefile
 - GitHub action to push docker image
-- install everything in one command
 - Fix commit signing
 - Improve stow (dot files flag)
 
@@ -16,7 +14,5 @@
 - Copy conventions of LazyVim
 
 == Install bugs
-- dev tools need to be installed before running git
-- bootstrap home-brew
 - bootstrap stow path then using it
 - carabiner for keyboard shortcuts?
