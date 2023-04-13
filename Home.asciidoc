@@ -2,6 +2,9 @@
 
 == TODO
 
+== Install bugs
+- bootstrap stow path then using it
+
 - keyboard rate
 - remap caps lock
 - remap spotlight to Raycast
@@ -15,7 +18,3 @@
 - LSP
 - Debug
 - Copy conventions of LazyVim
-
-== Install bugs
-- bootstrap stow path then using it
-- carabiner for keyboard shortcuts?
