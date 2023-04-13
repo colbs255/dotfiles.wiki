@@ -1,10 +1,8 @@
-= Welcome to the dotfiles wiki!
+= TODO
 
-== TODO
+== Install
 
-== Install bugs
 - bootstrap stow path then using it
-
 - keyboard rate
 - remap caps lock
 - remap spotlight to Raycast
