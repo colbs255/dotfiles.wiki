@@ -10,7 +10,13 @@
 
 == Neovim
 
-- Git: Float term, toggle term, lazygit, neogit
+- Git: Float term, toggle term
 - LSP
 - Debug
 - Copy conventions of LazyVim
+
+== Install bugs
+- dev tools need to be installed before running git
+- bootstrap home-brew
+- bootstrap stow path then using it
+- carabiner for keyboard shortcuts?
