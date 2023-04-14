@@ -13,6 +13,7 @@
 == Neovim
 
 - Git: Float term, toggle term
+- noice
 - LSP
 - Debug
 - Copy conventions of LazyVim
