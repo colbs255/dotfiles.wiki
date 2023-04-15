@@ -4,7 +4,7 @@
 
 - bootstrap stow path then using it
 - If your CLI tools were symlinked to $HOME/.docker/bin your path should be modified to include: $HOME/.docker/bin
-- installation is not compatible with intel macs
+- installation is not compatible with intel Macs (/usr/local/)
 - keyboard rate
 - remap caps lock
 - remap spotlight to Raycast
