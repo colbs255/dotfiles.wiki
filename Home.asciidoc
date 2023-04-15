@@ -3,6 +3,7 @@
 == Install
 
 - bootstrap stow path then using it
+- If your CLI tools were symlinked to $HOME/.docker/bin your path should be modified to include: $HOME/.docker/bin
 - keyboard rate
 - remap caps lock
 - remap spotlight to Raycast
