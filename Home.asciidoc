@@ -14,6 +14,7 @@
 
 == Neovim
 
+- stylua pipeline
 - Git: Float term, toggle term
 - noice
 - LSP
