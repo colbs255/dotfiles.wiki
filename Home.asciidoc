@@ -3,7 +3,6 @@
 == Install
 
 - Don't hardcode stow path.. I can temporarily add the brew thing to the path then stow should work
-- If your CLI tools were symlinked to $HOME/.docker/bin your path should be modified to include: $HOME/.docker/bin
 - installation is not compatible with intel Macs (/usr/local/)
 - keyboard rate
 - remap caps lock
