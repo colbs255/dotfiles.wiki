@@ -12,6 +12,7 @@
 - Fix commit signing
 - Improve stow (dot files flag)
 
+
 == Neovim
 
 - stylua pipeline
@@ -24,3 +25,4 @@
 == Other
 
 - Lazygit config
+- password manager
