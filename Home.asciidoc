@@ -20,3 +20,7 @@
 - LSP
 - Debug
 - Copy conventions of LazyVim
+
+== Other
+
+- Lazygit config
