@@ -27,3 +27,4 @@
 - password manager
 - Consider folke's configs: https://github.com/folke/dot
 - chezmoi
+- GitHub https vs ssh
