@@ -20,7 +20,6 @@
 - LSP
 - Debug
 - Copy conventions of LazyVim
-- Zenmode
 - which key
 
 == Other
