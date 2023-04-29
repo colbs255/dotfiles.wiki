@@ -11,7 +11,6 @@
 - Fix commit signing
 - Improve stow (dot files flag)
 
-
 == Neovim
 
 - stylua pipeline
@@ -21,6 +20,8 @@
 - Debug
 - Copy conventions of LazyVim
 - which key
+- neovim from scratch
+- oil
 
 == Other
 
