@@ -13,7 +13,7 @@
 
 == Neovim
 
-- Lazyload
+- Lazyload (puml, zen mode)
 - stylua pipeline
 - Git: Float term, toggle term
 - noice
