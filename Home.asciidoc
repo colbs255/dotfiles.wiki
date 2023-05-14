@@ -27,8 +27,13 @@
 == Other
 
 - password manager
-- NIX
 - Consider folke's configs: https://github.com/folke/dot
 - chezmoi
-- GitHub https vs ssh
 - install gh program?
+
+== Linux
+
+- flatpak?
+- Fedora Silverblue, Arch linux, manjaro, nixos
+- NIX
+- Best file manager?
