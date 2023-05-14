@@ -37,3 +37,4 @@
 - Fedora Silverblue, Arch linux, manjaro, nixos
 - NIX
 - Best file manager?
+- Selinux?
