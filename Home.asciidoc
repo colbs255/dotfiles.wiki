@@ -26,6 +26,7 @@
 
 == Other
 
+- put all dot files in a subfolder - cleans up the top level
 - password manager
 - Consider folke's configs: https://github.com/folke/dot
 - chezmoi
