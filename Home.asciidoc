@@ -39,3 +39,4 @@
 - NIX
 - Best file manager?
 - Selinux?
+- Bitwarden install: appImage, make a bitwarden.desktop file in /home/colby/.local/share/applications
