@@ -40,6 +40,7 @@
 
 == Linux
 
+- use recursive make commands?
 - flatpak?
 - Fedora Silverblue, Arch linux, manjaro, nixos
 - NIX
