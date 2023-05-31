@@ -2,14 +2,6 @@
 
 == Install
 
-
-.Mac and Linux compatibility
-- Settings, install, clean, folders
-- wezterm default program
-- stow path on installation
-
-- Don't hardcode stow path.. I can temporarily add the brew thing to the path then stow should work
-- installation is not compatible with intel Macs (/usr/local/)
 - keyboard rate
 - remap caps lock
 - remap spotlight to Raycast
@@ -38,6 +30,7 @@
 
 == Linux
 
+- should install script put the path in a common place?
 - use recursive make commands?
 - flatpak?
 - Fedora Silverblue, Arch linux, manjaro, nixos
