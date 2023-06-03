@@ -10,6 +10,7 @@
 
 == Neovim
 
+- speller
 - lua linter not using my settings
 - Lazyload (puml, zen mode)
 - stylua pipeline
