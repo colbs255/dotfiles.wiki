@@ -2,6 +2,7 @@
 
 == Install
 
+- single install script and command (aside from setting up ssh keys)
 - keyboard rate
 - remap caps lock
 - remap spotlight to Raycast
@@ -33,11 +34,8 @@
 
 == Linux
 
-- should install script put the path in a common place?
 - use recursive make commands?
-- flatpak?
 - Fedora Silverblue, Arch linux, manjaro, nixos
 - NIX
 - Best file manager?
 - Selinux?
-- Bitwarden install: appImage, make a bitwarden.desktop file in /home/colby/.local/share/applications
