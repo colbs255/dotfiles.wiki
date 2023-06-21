@@ -1,14 +1,9 @@
 = Sway TODO         
 
-- Caps lock to ctrl
-- repeat delay
-- repeat rate
 - default browser
 - default terminal
 - colors
-- wallpaper
 - lockscren
-- display size
 - move screen 1
 - display bar
 - auto turn off
