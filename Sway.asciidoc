@@ -1,7 +1,6 @@
 = Sway TODO         
 
 - default browser
-- default terminal
 - colors
 - lockscren
 - move screen 1
