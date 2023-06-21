@@ -1,6 +1,5 @@
 = Sway TODO         
 
-- default terminal
 - font
 - colors
 - lockscren
