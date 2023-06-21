@@ -7,3 +7,4 @@
 - display bar
 - auto turn off
 - speed up wifi
+- lock shortcut
