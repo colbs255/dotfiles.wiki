@@ -2,7 +2,7 @@
 
 - font
 - colors
-- lockscren
+- customize lockscreen
 - move screen 1
 - display bar
 - auto turn off
