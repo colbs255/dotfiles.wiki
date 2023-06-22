@@ -5,6 +5,6 @@
 - customize lockscreen
 - move screen 1
 - display bar
-- auto turn off
+- auto turn off: `sudo systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target`
 - speed up wifi
 - lock shortcut
