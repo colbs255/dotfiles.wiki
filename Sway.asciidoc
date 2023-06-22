@@ -8,3 +8,4 @@
 - auto turn off: `sudo systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target`
 - speed up wifi
 - lock shortcut
+- rofi
