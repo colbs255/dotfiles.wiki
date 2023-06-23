@@ -1,6 +1,5 @@
 = Sway TODO         
 
-- font
 - colors
 - customize lockscreen
 - move screen 1
