@@ -5,5 +5,4 @@
 - move screen 1
 - display bar
 - speed up wifi
-- lock shortcut
 - rofi
