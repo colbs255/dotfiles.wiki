@@ -27,7 +27,6 @@
 == Other
 
 - password manager
-- install bitwarden to brave
 - Consider folke's configs: https://github.com/folke/dot
 - chezmoi
 - install gh program?
