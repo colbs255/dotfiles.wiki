@@ -35,8 +35,7 @@
 == Linux
 
 - use recursive make commands?
-- Fedora Silverblue, Arch linux, manjaro, nixos
-- NIX
+- Arch linux (endevourOS)
+- NIXOS
 - Best file manager?
 - Selinux?
-- Zathura
