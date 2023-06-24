@@ -6,3 +6,4 @@
 - display bar
 - speed up wifi
 - rofi
+- spacebar for rofi?
