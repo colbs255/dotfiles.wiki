@@ -2,6 +2,7 @@
 
 - colors: https://thomashunter.name/i3-configurator/
 - customize lockscreen
+- fix sway config
 - move screen 1
 - display bar
 - speed up wifi
