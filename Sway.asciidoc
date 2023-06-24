@@ -6,6 +6,9 @@
 - move screen 1
 - display bar
 - speed up wifi
-- rofi
-- spacebar for rofi?
 - scratchpad
+
+== ROFI
+
+- web search
+- look
