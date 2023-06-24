@@ -39,3 +39,4 @@
 - NIX
 - Best file manager?
 - Selinux?
+- Zathura
