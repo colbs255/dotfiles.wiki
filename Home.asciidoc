@@ -38,3 +38,12 @@
 - NIXOS
 - Best file manager?
 - Selinux?
+
+== Rofi
+
+- search
+- look
+
+== waybar
+
+- look
