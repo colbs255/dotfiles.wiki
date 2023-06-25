@@ -1,6 +1,6 @@
 = TODO
 
-== Install
+== Mac
 
 - single install script and command (aside from setting up ssh keys)
 - keyboard rate
