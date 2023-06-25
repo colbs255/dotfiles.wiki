@@ -1,10 +1,7 @@
 = Sway TODO         
 
-- colors: https://thomashunter.name/i3-configurator/
 - fix sway config
-- move screen 1
 - display bar
-- scratchpad
 
 == ROFI
 
