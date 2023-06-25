@@ -1,8 +1,0 @@
-= Sway TODO         
-
-- display bar
-
-== ROFI
-
-- web search
-- look
