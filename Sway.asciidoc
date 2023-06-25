@@ -1,6 +1,5 @@
 = Sway TODO         
 
-- fix sway config
 - display bar
 
 == ROFI
