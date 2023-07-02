@@ -49,3 +49,8 @@
 - look
 
 == XPLR
+
+- XPM (package manager)
+- Command mode
+- Context switch
+- Map
