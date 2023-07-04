@@ -33,6 +33,7 @@
 
 == Linux
 
+- XDG open
 - use recursive make commands?
 - Arch linux (endevourOS)
 - NIXOS
