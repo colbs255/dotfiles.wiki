@@ -15,7 +15,6 @@
 - lua linter not using my settings
 - Lazyload (puml, zen mode)
 - stylua pipeline
-- Git: Float term, toggle term
 - noice
 - LSP
 - Debug
