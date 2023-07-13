@@ -26,7 +26,6 @@
 == Other
 
 - Consider folke's configs: https://github.com/folke/dot
-- chezmoi
 - install gh program?
 - gitui instead of lazygit
 
