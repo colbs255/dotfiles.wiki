@@ -31,6 +31,8 @@
 
 == Linux
 
+- automate rust/cargo install
+- install XPLR and bottom
 - XDG open
 - use recursive make commands?
 - Arch linux (endevourOS)
