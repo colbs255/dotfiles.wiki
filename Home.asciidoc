@@ -26,6 +26,7 @@
 == Other
 
 - Consider folke's configs: https://github.com/folke/dot
+- autoinstall haskell
 - install gh program?
 - gitui instead of lazygit
 
