@@ -20,8 +20,13 @@
 - Debug
 - Copy conventions of LazyVim
 - which key
-- neovim from scratch
-- oil
+- flash nvim
+- todo-coments
+- improved copilit
+- trouble
+- mini animate
+- buffer line
+- mini starter or start page
 
 == Other
 
