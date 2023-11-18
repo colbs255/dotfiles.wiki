@@ -36,6 +36,7 @@
 - show function header as you scroll down (like frozen pane in excel)
 - search git commits (checkout)
 - line numbers disabled by default
+- space-u for UI stuff (line numbers)
 
 == Other
 
