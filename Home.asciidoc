@@ -30,14 +30,11 @@
 - mini starter or start page
 
 == Lazyvim
+
 - Popup output at bottom window instead of full screen
 - Noice
 - show function header as you scroll down (like frozen pane in excel)
-- mode arrow
 - search git commits (checkout)
-- search man pages
-- search command history (already have this)
-- telescope arrow symbol
 
 == Other
 
