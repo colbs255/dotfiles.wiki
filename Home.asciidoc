@@ -12,6 +12,7 @@
 == Neovim
 
 - speller
+- mapping descriptions
 - lua linter not using my settings
 - Lazyload (puml, zen mode)
 - stylua pipeline
