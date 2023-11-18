@@ -14,12 +14,10 @@
 - speller
 - mapping descriptions
 - lua linter not using my settings
-- Lazyload (puml, zen mode)
 - stylua pipeline
 - noice
 - LSP
 - Debug
-- Copy conventions of LazyVim
 - which key
 - flash nvim
 - todo-coments
@@ -37,7 +35,6 @@
 
 == Other
 
-- Consider folke's configs: https://github.com/folke/dot
 - autoinstall haskell
 - install gh program?
 - gitui instead of lazygit
