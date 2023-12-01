@@ -19,7 +19,6 @@
 - LSP
 - Debug
 - which key
-- flash nvim
 - todo-coments
 - improved copilit
 - trouble
@@ -49,11 +48,6 @@
 - NIXOS
 - Best file manager?
 - Selinux?
-
-== Rofi
-
-- search
-- look
 
 == waybar
 
