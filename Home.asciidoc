@@ -15,7 +15,6 @@
 - lua linter not using my settings
 - stylua pipeline
 - noice
-- LSP
 - Debug
 - which key
 - todo-coments
