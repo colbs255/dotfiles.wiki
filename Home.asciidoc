@@ -11,7 +11,6 @@
 
 == Neovim
 
-- speller
 - mapping descriptions
 - lua linter not using my settings
 - stylua pipeline
@@ -20,7 +19,7 @@
 - Debug
 - which key
 - todo-coments
-- improved copilit
+- improved copilot
 - trouble
 - mini animate
 - buffer line
@@ -32,19 +31,6 @@
 - Noice
 - show function header as you scroll down (like frozen pane in excel)
 
-== Other
-
-- autoinstall haskell
-- install gh program?
-- gitui instead of lazygit
-
 == Linux
 
-- automate rust/cargo install
-- install XPLR and bottom
 - XDG open
-- use recursive make commands?
-- Arch linux (endevourOS)
-- NIXOS
-- Best file manager?
-- Selinux?
