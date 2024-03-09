@@ -11,7 +11,6 @@
 
 == Neovim
 
-- mapping descriptions
 - lua linter not using my settings
 - stylua pipeline
 - noice
@@ -29,7 +28,3 @@
 - Popup output at bottom window instead of full screen
 - Noice
 - show function header as you scroll down (like frozen pane in excel)
-
-== Linux
-
-- XDG open
