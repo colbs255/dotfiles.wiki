@@ -11,8 +11,6 @@
 
 == Neovim
 
-- lua linter not using my settings
-- stylua pipeline
 - noice
 - Debug
 - which key
