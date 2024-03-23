@@ -6,7 +6,6 @@
 - keyboard rate
 - remap caps lock
 - remap spotlight to Raycast
-- GitHub action to push docker image
 - Fix commit signing
 
 == Neovim
