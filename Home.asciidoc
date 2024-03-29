@@ -23,9 +23,6 @@
 - mini animate
 - buffer line
 - mini starter or start page
-
-== Lazyvim
-
 - Popup output at bottom window instead of full screen
 - Noice
 - show function header as you scroll down (like frozen pane in excel)
