@@ -8,6 +8,10 @@
 - remap spotlight to Raycast
 - Fix commit signing
 
+== Linux
+
+- grim/slurp/swappy flow
+
 == Neovim
 
 - noice
