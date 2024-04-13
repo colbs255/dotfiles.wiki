@@ -2,8 +2,6 @@
 
 == SDLC
 
-- shellcheck scripts
-
 == Mac
 
 - single install script and command (aside from setting up ssh keys)
