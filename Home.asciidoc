@@ -16,6 +16,7 @@
 
 == Neovim
 
+- all plugins from lualine
 - noice
 - Debug
 - which key
