@@ -14,9 +14,20 @@
 
 - grim/slurp/swappy flow
 
+== Mini.nvim
+
+- ai
+- git
+- move
+- simple indent lines?
+- notify
+- splitjoin
+- tabline
+- trailspace
+
 == Neovim
 
-- consider all plugins from mini.nvim
+- snap v telescope v pick
 - noice
 - Debug
 - which key
