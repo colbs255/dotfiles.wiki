@@ -16,12 +16,9 @@
 
 == Mini.nvim
 
-- ai
 - git
-- simple indent lines?
 - notify
 - splitjoin
-- tabline
 - trailspace
 
 == Neovim
