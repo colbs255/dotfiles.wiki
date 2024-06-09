@@ -23,6 +23,9 @@
 
 == Neovim
 
+- write status line from scratch
+- undo tree (plugin)
+- git blame integration
 - snap v telescope v pick
 - noice
 - Debug
