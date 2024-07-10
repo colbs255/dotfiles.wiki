@@ -4,6 +4,7 @@
 
 == Mac
 
+- setup nix and nix Darwin
 - single install script and command (aside from setting up ssh keys)
 - keyboard rate
 - remap caps lock
