@@ -4,7 +4,7 @@
 
 == Mac
 
-- setup nix and nix Darwin
+- setup nix darwin and home manager
 - single install script and command (aside from setting up ssh keys)
 - keyboard rate
 - remap caps lock
