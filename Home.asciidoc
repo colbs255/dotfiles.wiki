@@ -24,6 +24,7 @@
 
 == Neovim
 
+- Lazy load mini.move
 - write status line from scratch
 - undo tree (plugin)
 - git blame integration
