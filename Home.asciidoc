@@ -15,6 +15,11 @@
 
 - grim/slurp/swappy flow
 
+== Snacks.nvim
+
+- indent
+- input
+
 == Mini.nvim
 
 - git
