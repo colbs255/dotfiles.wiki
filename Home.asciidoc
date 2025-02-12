@@ -15,10 +15,7 @@
 
 - grim/slurp/swappy flow
 
-== Snacks.nvim
-
-- indent
-- input
+== treefmt
 
 == Mini.nvim
 
